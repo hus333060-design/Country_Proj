@@ -22,10 +22,9 @@ main.dark, header.dark {
   color: var(--element-color);
 }
 .header-container {
-  box-shadow: rgba(0, 0, 0, 0.5) 0px 0px 0px 0.5px;
-  background-color: white;
+ box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
   padding-inline: 20px;
-  background-color: var(---background-color);
+  background-color: var(--background-color);
 }
 
 .header-content {
@@ -40,9 +39,10 @@ main.dark, header.dark {
   display: flex;
   align-items: center;
   gap: 8px;
+  cursor: pointer;
 }
 
-.selectors {
+    .selectors {
    max-width: 1200px;
   display: flex;
   justify-content: space-between;
@@ -50,6 +50,7 @@ main.dark, header.dark {
   margin-bottom: 20px;
   background-color: var(---background-color);
   margin-inline: 1rem;
+  padding-top: 1rem;
 }
 
 .serach-container {
@@ -233,6 +234,7 @@ transform: scale(1.1);
   display: flex;
   justify-content: space-between;
   align-items: center;
+ 
   
 }
 .serach-container {
