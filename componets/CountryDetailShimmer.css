@@ -1,0 +1,27 @@
+.shimmer-backBtn{
+    background-color: #ccc ;
+    width: 60px;
+}
+.shimmer-CountryDetail{
+    margin-top: 2.5rem;
+}
+.img{
+    height: 250px;
+    width: 300px;
+    background-color: #ccc !important;
+}
+.heading{
+     height: 20px;
+    width: 300px;
+    background-color: #ccc !important;
+}
+.shimmer-details-text{
+    display: inline-flex;
+    margin-top: 20px;
+}
+
+.shimmer-details-text span{
+  height: 15px;
+  width: 150px;
+  background-color: #ccc !important;
+}
