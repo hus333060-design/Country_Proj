@@ -107,7 +107,7 @@ main.dark, header.dark {
 
 .countries-container {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
    gap: 24px;
     margin-inline: 1rem;
 }
@@ -264,14 +264,8 @@ transform: scale(1.1);
   .details-text {
     max-height: unset;
   }
-  .countries-container {
-  display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
-  margin-inline: 1rem;
-}
-  .country-card{
-    max-width: 150px;
-  }
+  
+  
 
   .country-details img {
     width: 100%;
